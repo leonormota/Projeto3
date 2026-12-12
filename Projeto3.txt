@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Mini-desafio - Tema 2</title>
+</head>
+<body>
+    <h1>Mini-desafio: consola e confirmação</h1>
+
+    <script>
+        // 1. Mensagens de estado na consola
+        console.log("Estado: programa iniciado.");
+        console.log("Estado: à espera da confirmação do utilizador...");
+
+        // 2. Pedir confirmação antes de avançar (devolve true ou false)
+        let avancar = confirm("Queres avançar?");
+
+        // 3. Reagir à resposta do utilizador
+        if (avancar) {
+            console.log("Estado: o utilizador confirmou. A avançar!");
+            alert("Confirmado! O programa avançou.");
+        } else {
+            console.log("Estado: o utilizador cancelou. Programa parado.");
+        }
+    </script>
+</body>
+</html>
+
